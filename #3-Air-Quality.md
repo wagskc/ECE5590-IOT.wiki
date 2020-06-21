@@ -3,7 +3,7 @@
 In this project we will be creating an air quality meter that uploads data to the internet through ThingSpeak while displaying it on a LCD.
 
 # Setup Picture
-
+![](https://drive.google.com/file/d/1-3XvhDTrIM8aa1383Fnl5K0ISnWbEGxU/view?usp=sharing)
 # Video
 
 https://www.youtube.com/watch?v=dIfeyKl0b7U
