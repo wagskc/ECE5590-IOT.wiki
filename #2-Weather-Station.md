@@ -1,0 +1,1 @@
+In this project we will be creating a weather station that uploads data to the internet through ThingSpeak.
