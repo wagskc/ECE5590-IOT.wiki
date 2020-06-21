@@ -4,6 +4,8 @@ In this project we will be creating a weather station that uploads data to the i
 
 # Setup Picture
 
+https://drive.google.com/file/d/1EP1HWczjteqY0iog9CMKSygQXmnKlYMi/view?usp=sharing
+
 # Video
 
 # Code
