@@ -8,7 +8,7 @@ https://drive.google.com/file/d/12l4E763MsU950rIGdggafVnYZ8gj_yM-/view?usp=shari
 
 # Code
 
-'int switchState = 0;
+int switchState = 0;
 Void setup() {
 pinMode(3, OUTPUT);
 pinMode(4, OUTPUT);
