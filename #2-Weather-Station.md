@@ -4,6 +4,8 @@ In this project we will be creating a weather station that uploads data to the i
 
 # Setup Picture
 
+# Video
+
 # Code
 
 #include "DHT.h"
