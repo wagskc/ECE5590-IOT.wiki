@@ -8,6 +8,8 @@ https://drive.google.com/file/d/1EP1HWczjteqY0iog9CMKSygQXmnKlYMi/view?usp=shari
 
 # Video
 
+https://drive.google.com/file/d/15C8MBy796nWoXJ8VcX4HEtXKHS1ULYNA/view
+
 # Code
 
 #include "DHT.h"
