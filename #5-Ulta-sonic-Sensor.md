@@ -1,13 +1,13 @@
 # Description
-For this exercise, we were tasked with using the Ultrasonic sensor to detect the distance between the sensor and an object. If the object is within 200cm an LED bulb will light up and a buzzer will sound.
 
-# The data collected (distance in cm and inches) will be then outputted in a text file using a Raspberry Pi.
+We used the Ultrasonic sensor to detect the distance between the sensor and an object. If the object comes within 200cm an LED bulb will light up and a buzzer will sound. The data collected (distance in cm and inches) will be then outputted in a text file using a Raspberry Pi.
 
-Set-Up Picture
+#Set-Up Picture
+
 (https://drive.google.com/file/d/16ZDrncHMwlaqOXP93ayIXxh8-lLTTLYE/view?usp=sharing
 
-# Code
-Arduino
+#Arduino
+
 int trigPin = 12;    // Trigger
 int echoPin = 11;    // Echo
 const int buzzer = 9;
