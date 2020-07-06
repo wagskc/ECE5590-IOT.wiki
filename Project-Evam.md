@@ -20,7 +20,7 @@ ThingSpeak
 AdaFruit dashboard
 I2C I/O Expander (Lia's setup)
 Bi-directional 3.3/5V level converters (Lia's setup)
-#Code
+# Code
 #include <Wire.h>
 #include <DHT.h>
 #include <LiquidCrystal.h>
@@ -639,12 +639,12 @@ void loop()
   }
   
   delay(50);
-#Screenshots Thing Speak
+# Screenshots Thing Speak
 ![](https://camo.githubusercontent.com/fad0e5e87d62611569b3e5088ee75ddf54c46993/68747470733a2f2f692e696d6775722e636f6d2f514168546648382e706e67)
 #AdaFruit Dashboard
 ![](https://camo.githubusercontent.com/01da61179a5c59a868d15f869eeebe69edd1f44d/68747470733a2f2f692e696d6775722e636f6d2f6d5263527830722e706e67)
 
-#Lesson's Learned
+# Lesson's Learned
 * Arduino Sensor Code Refinment
 * MIT app Creator Logic and Lists
 * MIT app UI/UX
