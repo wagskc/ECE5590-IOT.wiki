@@ -1,6 +1,9 @@
 # Team Member
+
 Lia Vang, Arduino (Exam 1) / Twitter / Node Red 
+
 Adam Wagner, Node Red / Email 
+
 Mengchen Wang, Facebook
 
 # Description
